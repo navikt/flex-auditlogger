@@ -29,4 +29,6 @@ management:
   metrics.export.prometheus.enabled: true
 
 server:
+  tomcat:
+    max-locale-count: -1
   shutdown: graceful
